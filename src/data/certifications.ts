@@ -56,12 +56,12 @@ export function getCertificatePdfUrl(filename: string): string | undefined {
 
 export const CERTIFICATIONS: Certification[] = [
   {
-    title: 'AWS ML Engineer Associate: Collect, Ingest, and Store Data',
-    issuer: 'AWS Training & Certification',
-    date: 'October 17, 2026',
+    title: 'Low Level Design',
+    issuer: 'TakeUForward (TUF)',
+    date: 'December 4, 2026',
     type: 'Completion Certificate',
-    credentialId: null,
-    file: 'AWS ML Engineer Associate - collectingest and store data.pdf',
+    credentialId: 'NN1A-Ye4wKTlP',
+    file: 'certificate-Ye4wKTlP.pdf',
   },
   {
     title: 'Google Cloud Gen AI Academy APAC 2026 (Cohort 2)',
@@ -102,5 +102,13 @@ export const CERTIFICATIONS: Certification[] = [
     type: 'Completion Certificate',
     credentialId: 'NN1A-DsaJbWN9',
     file: 'OOPs-JAVA.pdf',
+  },
+  {
+    title: 'Learn C++',
+    issuer: 'CodeChef',
+    date: 'November 21, 2024',
+    type: 'Completion Certificate',
+    credentialId: '9aec840',
+    file: 'rishitmodeiji-Learn C++.pdf',
   },
 ];
